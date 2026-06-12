@@ -1,0 +1,19 @@
+# parts.db is regenerated from parts.sql via scripts/rebuild_db.sh
+parts.db
+parts.db-journal
+parts.db-wal
+parts.db-shm
+
+# Editor / OS cruft
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# KiCad backup cruft (if anyone ever opens this dir as a project)
+*-backups/
+*.bak*
+
+# Python bytecode
+__pycache__/
+*.pyc

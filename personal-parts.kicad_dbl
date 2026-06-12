@@ -1,0 +1,499 @@
+{
+  "meta": { "version": 0 },
+  "name": "Personal Parts",
+  "description": "Personal internal parts catalog (resistors, capacitors, inductors, diodes, IC power, IC logic, IC analog, connectors, RF components, crystals, transistors, IC MCU, modules, switches, fuses, varistors)",
+  "source": {
+    "type": "odbc",
+    "dsn": "",
+    "username": "",
+    "password": "",
+    "timeout_seconds": 5,
+    "connection_string": "Driver=SQLite3;Database=/home/ckessinger@nevco.local/Documents/personal/personal-kicad-libs/parts.db;"
+  },
+  "libraries": [
+    {
+      "name": "Resistors",
+      "table": "resistors_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Tolerance",    "column": "tolerance",    "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Power",        "column": "power",        "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "Capacitors",
+      "table": "capacitors_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Voltage",      "column": "voltage",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Tolerance",    "column": "tolerance",    "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Dielectric",   "column": "dielectric",   "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "Inductors",
+      "table": "inductors_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Current",      "column": "current",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Tolerance",    "column": "tolerance",    "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "DCR",          "column": "dcr",          "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "Diodes",
+      "table": "diodes_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Type",         "column": "type",         "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Vf",           "column": "vf",           "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "If",           "column": "if_rated",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Vr",           "column": "vr",           "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "IC - Power",
+      "table": "ic_power_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Function",     "column": "function",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Vin",          "column": "vin",          "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Vout",         "column": "vout",         "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Iout",         "column": "iout",         "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "IC - Logic",
+      "table": "ic_logic_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Family",       "column": "family",       "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Function",     "column": "function",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Voltage",      "column": "voltage",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Pin Count",    "column": "pin_count",    "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "Connectors",
+      "table": "connectors_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Type",         "column": "type",         "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Pin Count",    "column": "pin_count",    "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Pitch",        "column": "pitch",        "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Gender",       "column": "gender",       "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Orientation",  "column": "orientation",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mounting",     "column": "mounting",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "RF Components",
+      "table": "rf_components_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Function",     "column": "function",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Freq Range",   "column": "freq_range",   "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Impedance",    "column": "impedance",    "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "Crystals",
+      "table": "crystals_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",            "column": "value",            "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",      "column": "description",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Load Capacitance", "column": "load_capacitance", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Tolerance",        "column": "tolerance",        "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "ESR",              "column": "esr",              "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Package",          "column": "package",          "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer",     "column": "manufacturer",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",              "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",        "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",        "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",        "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",        "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",             "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",        "column": "datasheet",        "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "Transistors",
+      "table": "transistors_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Type",         "column": "type",         "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "V Max",        "column": "v_max",        "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "I Max",        "column": "i_max",        "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Rds(on)",      "column": "rds_on",       "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Vgs(th)",      "column": "vgs_th",       "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "IC - MCU",
+      "table": "ic_mcu_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Core",         "column": "core",         "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Flash",        "column": "flash",        "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "RAM",          "column": "ram",          "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Radio",        "column": "radio",        "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Voltage",      "column": "voltage",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Pin Count",    "column": "pin_count",    "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "Modules",
+      "table": "modules_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Function",     "column": "function",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Interface",    "column": "interface",    "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Voltage",      "column": "voltage",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mounting",     "column": "mounting",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "Fuses",
+      "table": "fuses_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",            "column": "value",            "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",      "column": "description",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Type",             "column": "type",             "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Current",          "column": "current_rating",   "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Trip Current",     "column": "trip_current",     "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Voltage",          "column": "voltage_rating",   "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",          "column": "package",          "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer",     "column": "manufacturer",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",              "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",        "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",        "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",        "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",        "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",             "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",        "column": "datasheet",        "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "Switches",
+      "table": "switches_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",           "column": "value",           "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",     "column": "description",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Type",            "column": "type",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Contact Form",    "column": "contact_form",    "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Action",          "column": "action",          "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Actuation Force", "column": "actuation_force", "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Current",         "column": "current_rating",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Voltage",         "column": "voltage_rating",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Orientation",     "column": "orientation",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mounting",        "column": "mounting",        "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",         "column": "package",         "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer",    "column": "manufacturer",    "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",             "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",       "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",       "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",       "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",       "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",            "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",       "column": "datasheet",       "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "IC - Analog",
+      "table": "ic_analog_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Function",     "column": "function",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Channels",     "column": "channels",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Voltage",      "column": "voltage",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Bandwidth",    "column": "bandwidth",    "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Pin Count",    "column": "pin_count",    "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    },
+    {
+      "name": "Varistors",
+      "table": "varistors_active",
+      "key": "internal_pn",
+      "symbols": "symbols",
+      "footprints": "footprints",
+      "fields": [
+        { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
+        { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
+        { "name": "Working V",    "column": "v_working_dc", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Clamp V",      "column": "v_clamp",      "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Energy",       "column": "energy",       "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Ipeak",        "column": "i_peak",       "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Package",      "column": "package",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Manufacturer", "column": "manufacturer", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "MPN",          "column": "mpn",                "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Mfr Alt 1",    "column": "manufacturer_alt1",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 1",    "column": "mpn_alt1",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "Mfr Alt 2",    "column": "manufacturer_alt2",  "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "MPN Alt 2",    "column": "mpn_alt2",           "visible_on_add": false, "visible_in_chooser": false, "show_name": true  },
+        { "name": "LCSC",         "column": "lcsc_pn",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
+        { "name": "Datasheet",    "column": "datasheet",    "visible_on_add": false, "visible_in_chooser": false, "show_name": false }
+      ],
+      "properties": {
+        "description": "description",
+        "keywords": "description",
+        "exclude_from_bom": false,
+        "exclude_from_board": false
+      }
+    }
+  ]
+}
