@@ -12,7 +12,28 @@ referenced directly — nothing is duplicated.
 sudo apt install unixodbc libsqliteodbc sqlite3
 ```
 
-Verify `/etc/odbcinst.ini` has a `[SQLite3]` section.
+On a **native** (non-flatpak) KiCad, verify `/etc/odbcinst.ini` has a `[SQLite3]`
+section; the `.kicad_dbl` can then use the portable `Driver=SQLite3` alias.
+
+**Flatpak KiCad** (`org.kicad.KiCad`) ships **no** SQLite ODBC driver and can't
+resolve the `Driver=SQLite3` alias — it fails with
+`could not connect to database … Can't open lib 'SQLite3' : file not found`.
+Stage the host driver where the sandbox can reach it:
+
+```bash
+mkdir -p ~/.config/odbc-kicad
+cp "$(dpkg -L libsqliteodbc | grep -m1 '/libsqlite3odbc.*\.so')" ~/.config/odbc-kicad/
+```
+
+and point the `.kicad_dbl` `connection_string` straight at the `.so` by full
+path instead of the alias (this is how this repo's `.kicad_dbl` is configured):
+
+```
+Driver=/home/<you>/.config/odbc-kicad/libsqlite3odbc.so;Database=/abs/path/to/parts.db;
+```
+
+⚠️ The full-path form makes the connection string **machine-specific** (absolute
+driver + `parts.db` paths). Adjust both paths when cloning to a new machine.
 
 ### 2. Clone and build the database
 

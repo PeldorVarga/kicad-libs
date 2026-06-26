@@ -56,8 +56,12 @@ you the current schema automatically.
 ## KiCad wiring
 
 - KiCad needs `PERSONAL_LIB` set in **Preferences -> Configure Paths** pointing
-  at the repo root. `.kicad_dbl` uses `${PERSONAL_LIB}/parts.db` in its ODBC
-  connection string.
+  at the repo root.
+- **ODBC connection string is machine-specific.** Flatpak KiCad ships no SQLite
+  ODBC driver, so `Driver=SQLite3` fails (`Can't open lib 'SQLite3'`). The
+  `.kicad_dbl` connection string points at a full driver path
+  (`~/.config/odbc-kicad/libsqlite3odbc.so`) and an absolute `parts.db` path —
+  **not** `${PERSONAL_LIB}`. See README §1. Adjust both paths per machine.
 - Library format in KiCad's library manager is **Database**, path is
   `${PERSONAL_LIB}/personal-parts.kicad_dbl`.
 - Changes to `parts.db` are picked up on reopen of the library — no KiCad
