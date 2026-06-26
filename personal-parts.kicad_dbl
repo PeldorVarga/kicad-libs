@@ -8,7 +8,7 @@
     "username": "",
     "password": "",
     "timeout_seconds": 5,
-    "connection_string": "Driver=SQLite3;Database=/home/ckessinger@nevco.local/Documents/personal/personal-kicad-libs/parts.db;"
+    "connection_string": "Driver=/home/ckessinger@nevco.local/.config/odbc-kicad/libsqlite3odbc.so;Database=/home/ckessinger@nevco.local/Documents/personal/personal-kicad-libs/parts.db;"
   },
   "libraries": [
     {
@@ -18,6 +18,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Tolerance",    "column": "tolerance",    "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -46,6 +47,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Voltage",      "column": "voltage",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -75,6 +77,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Current",      "column": "current",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -104,6 +107,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Type",         "column": "type",         "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -134,6 +138,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Function",     "column": "function",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -164,6 +169,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Family",       "column": "family",       "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -194,6 +200,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Type",         "column": "type",         "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -226,6 +233,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Function",     "column": "function",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -255,6 +263,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",      "column": "internal_pn",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",            "column": "value",            "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",      "column": "description",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Load Capacitance", "column": "load_capacitance", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -284,6 +293,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Type",         "column": "type",         "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -315,6 +325,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Core",         "column": "core",         "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -347,6 +358,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Function",     "column": "function",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -377,6 +389,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",      "column": "internal_pn",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",            "column": "value",            "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",      "column": "description",      "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Type",             "column": "type",             "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -407,6 +420,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",     "column": "internal_pn",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",           "column": "value",           "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",     "column": "description",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Type",            "column": "type",            "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -441,6 +455,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Function",     "column": "function",     "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
@@ -472,6 +487,7 @@
       "symbols": "symbols",
       "footprints": "footprints",
       "fields": [
+        { "name": "Internal_PN",  "column": "internal_pn",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
         { "name": "Value",        "column": "value",        "visible_on_add": true,  "visible_in_chooser": true,  "show_name": false },
         { "name": "Description",  "column": "description",  "visible_on_add": false, "visible_in_chooser": true,  "show_name": false },
         { "name": "Working V",    "column": "v_working_dc", "visible_on_add": false, "visible_in_chooser": true,  "show_name": true  },
