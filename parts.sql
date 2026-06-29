@@ -107,7 +107,7 @@ CREATE TABLE diodes (
     footprints         TEXT NOT NULL
 );
 INSERT INTO diodes VALUES('DIO-SMA-S1B-1','Rectifier diode 100V 1A SMA (DO-214AC)','S1B','rectifier',NULL,'1A','100V','DO-214AC (SMA)',NULL,'S1B',NULL,NULL,NULL,NULL,'C503811',NULL,'active','Device:D','Diode_SMD:D_SMA');
-INSERT INTO diodes VALUES('DIO-SMA-TVS-SMAJ12A-1','TVS diode unidirectional 12V standoff, 13.3V Vbr, 19.9V clamp, 400W SMA (DO-214AC)','SMAJ12A','tvs',NULL,NULL,'12V','DO-214AC (SMA)','Vishay','SMAJ12A-E3/61',NULL,NULL,NULL,NULL,'C89613',NULL,'active','Device:D_TVS','Diode_SMD:D_SMA');
+INSERT INTO diodes VALUES('DIO-SMA-TVS-SMAJ12A-1','TVS diode unidirectional 12V standoff, 13.3V Vbr, 19.9V clamp, 400W SMA (DO-214AC)','SMAJ12A','tvs',NULL,NULL,'12V','DO-214AC (SMA)','Vishay','SMAJ12A-E3/61',NULL,NULL,NULL,NULL,'C89613',NULL,'active','Diode:SMAJ12A','Diode_SMD:D_SMA');
 INSERT INTO diodes VALUES('DIO-SOD123FL-1','Diode SOD-123FL','D-SOD123FL',NULL,NULL,NULL,NULL,'SOD-123FL',NULL,NULL,NULL,NULL,NULL,NULL,'C3020461',NULL,'active','Device:D','Diode_SMD:D_SOD-123F');
 INSERT INTO diodes VALUES('DIO-LED-0603-YELLOW-1','LED Yellow 0603 SMD (Lite-On LTST-C190KSKT)','Yellow','led','2.1V',NULL,NULL,'0603','Lite-On','LTST-C190KSKT',NULL,NULL,NULL,NULL,'C125095',NULL,'active','Device:LED','LED_SMD:LED_0603_1608Metric');
 INSERT INTO diodes VALUES('DIO-LED-0603-YELLOWGREEN-1','LED Yellow-Green 0603 SMD (Lite-On LTST-C190KGKT)','Yellow-Green','led','2.0V',NULL,NULL,'0603','Lite-On','LTST-C190KGKT',NULL,NULL,NULL,NULL,'C125094',NULL,'active','Device:LED','LED_SMD:LED_0603_1608Metric');
@@ -376,7 +376,7 @@ CREATE TABLE ic_analog (
     footprints         TEXT NOT NULL
 );
 INSERT INTO ic_analog VALUES('ICA-OPAMP-TLC082-1','Dual JFET-input op-amp SOIC-8 (TI TLC082/TLC072)','TLC082','opamp','2','5-16V','10MHz GBW',8,'SOIC-8','Texas Instruments','TLC072IDR','Texas Instruments','TLC072AIDR','Texas Instruments','TLC082IDR','C118202',NULL,'active','Amplifier_Operational:TL072','Package_SO:SOIC-8_3.9x4.9mm_P1.27mm');
-INSERT INTO ic_analog VALUES('ICA-OPTO-ACPL224-1','Dual-channel transistor-output optocoupler SO-8 (Broadcom ACPL-224-500E)','ACPL-224','optocoupler','2','3.75kV iso',NULL,8,'SO-8','Broadcom','ACPL-224-500E',NULL,NULL,NULL,NULL,'C6795848',NULL,'active','Isolator:PC827','Package_SO:SOIC-8_3.9x4.9mm_P1.27mm');
+INSERT INTO ic_analog VALUES('ICA-OPTO-ACPL224-1','Dual-channel AC-input transistor-output optocoupler SO-8 (Broadcom ACPL-224-500E)','ACPL-224','optocoupler','2','3.75kV iso',NULL,8,'SO-8','Broadcom','ACPL-224-500E',NULL,NULL,NULL,NULL,'C6795848',NULL,'active','Isolator:LTV-824','Package_SO:SOIC-8_3.9x4.9mm_P1.27mm');
 CREATE TABLE varistors (
     internal_pn        TEXT PRIMARY KEY,
     description        TEXT NOT NULL,
