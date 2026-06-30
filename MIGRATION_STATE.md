@@ -115,8 +115,15 @@ FORMERLY-DEFERRED, now DONE:
     PERSONAL → ${PERSONAL_LIB}/footprints/PERSONAL.pretty. Relink was geometrically a no-op; nets
     (R_RECT / Net-(IC8-~1) / GND / C) carried over unchanged.
 
-NOT in DB / leave as-is: H1, H2 (MOUNT-PAD-ROUND3.6 mounting pads — mechanical, intentionally excluded);
-power symbols (+3V3, +12V, GND) left on eagle-import; can move to stock power symbols later if desired.
+NOT in DB / leave as-is: H1, H2 (MOUNT-PAD-ROUND3.6 mounting pads — mechanical, intentionally excluded).
+
+Power symbols (2026-06-30): +3V3 (15), GND (37), +12V (3) remapped from eagle-import to stock
+`power:` lib via Change Symbols; nets preserved (pin names identical). PWR_FLAG ×3 were already stock.
+Post-conversion only the 2 MOUNT-PAD symbols remain on the eagle-import lib.
+
+Late fix (2026-06-30): C24/C25 (10u 1206, component #17) were found still on eagle-import:C-EUC1206
+on page 2 — missed in the original #17 pass — and relinked to Personal:CAP-1206-10U-25V-X7R-1.
+Lesson: this is a 2-page schematic; verify relink counts hit BOTH pages, not just page 1.
 
 ## DB symbol fixes made during this migration (all committed)
 
