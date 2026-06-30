@@ -1,8 +1,8 @@
 # Pump-controller → Personal DB migration — resume state
 
-_Last updated: 2026-06-29 (session "symbol-conversion"). All 41 components relinked & verified
-EXCEPT #29 (SW1) and #33 (IC8), which were deferred to the end. Two DB symbol fixes made this
-session (see "DB changes pending commit"). RESUME = handle the two deferred parts, then commit._
+_Last updated: 2026-06-30 (session "symbol-conversion"). ✅ MIGRATION COMPLETE — all 41
+components relinked & verified, including the two formerly-deferred parts #29 (SW1) and
+#33 (IC8). Three DB symbol fixes + one custom footprint drawn this migration (see notes)._
 
 ## What this task is
 
@@ -56,8 +56,7 @@ user to reply `next` (done/verified) or describe a problem.
 
 ## PROGRESS — 41 components total
 
-✅ DONE (verified by user): 1–28, 30–32, 34–41.
-   (i.e. everything EXCEPT the two deferred parts below.)
+✅ DONE (verified by user): ALL 1–41. Migration complete.
 
 1. RES-0603-1K-1      → R1 R4 R23 R24
 2. RES-0603-2K1-1     → R35
@@ -103,23 +102,29 @@ user to reply `next` (done/verified) or describe a problem.
 40. VAR-1206-B72520-1         → R36               | Device:Varistor / Resistor_SMD:R_1206_3216Metric | TDK/EPCOS B72520T0400K062 C2935553
 41. FUS-1206-2A-SLOW-1        → R37               | Device:Fuse / Fuse:Fuse_1206_3216Metric | one-time slow-blow (NOT PTC) Bel Fuse 0685T2000-01 C3165974
 
-⏳ DEFERRED — still to do (RESUME HERE):
+FORMERLY-DEFERRED, now DONE:
 29. SWT-TACT-1825910-6-1      → SW1               | Switch:SW_Push / Button_Switch_THT:SW_PUSH_6mm | TE 1825910-6 C428628
-    Deferred by user. TODO: confirm SW_PUSH_6mm THT pad pattern/pitch matches the board's existing 1825910-6 footprint before accepting the footprint swap.
-33. ICP-BRIDGE-HDS10M-1       → IC8               | Device:D_Bridge_+-AA / PERSONAL:Bridge_HDS10M_4SMD_GullWing
-    Deferred by user. ⚠ CUSTOM FOOTPRINT NOT YET DRAWN (PERSONAL.pretty is empty). Board currently
-    carries Eagle footprint "HDS10M13_vf...." (4-pin SMD, placed at 128.0011,128.5036). TODO: either
-    draw PERSONAL:Bridge_HDS10M_4SMD_GullWing.kicad_mod from that geometry, OR relink the symbol only
-    and keep the board's existing footprint (uncheck "Replace footprints with those specified by symbols").
+    Resolved: hole pattern matches (6.5x4.5mm grid). Model changed 4-pin → 2-pin (SW_PUSH_6mm ties
+    the two holes on each long edge: nodes 1,1 / 2,2). Board pads were net-unassigned, so no PCB
+    routing lost; the two distinct switch nets land one-per-terminal.
+33. ICP-BRIDGE-HDS10M-1       → IC8               | Device:D_Bridge_+A-A / PERSONAL:Bridge_HDS10M_4SMD_GullWing
+    Resolved: (a) DB symbol corrected Device:D_Bridge_+-AA → Device:D_Bridge_+A-A to match board pad
+    order (pad1=+, 2=AC, 3=-, 4=AC; the +-AA variant would have put "-" on an AC pad). (b) Drew
+    PERSONAL.pretty/Bridge_HDS10M_4SMD_GullWing.kicad_mod as an exact replica of the board footprint
+    (pads 1-4 same positions/sizes) + courtyard. (c) Created project fp-lib-table registering
+    PERSONAL → ${PERSONAL_LIB}/footprints/PERSONAL.pretty. Relink was geometrically a no-op; nets
+    (R_RECT / Net-(IC8-~1) / GND / C) carried over unchanged.
 
-NOT in DB / leave as-is: H1, H2 (MOUNT-PAD-ROUND3.6 mounting pads — mechanical, intentionally excluded).
+NOT in DB / leave as-is: H1, H2 (MOUNT-PAD-ROUND3.6 mounting pads — mechanical, intentionally excluded);
+power symbols (+3V3, +12V, GND) left on eagle-import; can move to stock power symbols later if desired.
 
-## DB changes pending commit (this session — NOT yet committed)
+## DB symbol fixes made during this migration (all committed)
 
-`parts.db` edited + `parts.sql` re-dumped, but `git add parts.sql && commit` NOT run (user batches commits):
-- diodes:    DIO-SMA-TVS-SMAJ12A-1  symbols  Device:D_TVS      → Diode:SMAJ12A   (unidirectional TVS)
-- ic_analog: ICA-OPTO-ACPL224-1     symbols  Isolator:PC827    → Isolator:LTV-824 (AC-input dual opto)
-Footprints unchanged for both. Commit these together when ready (see CLAUDE.md source-of-truth note).
+- diodes:    DIO-SMA-TVS-SMAJ12A-1  symbols  Device:D_TVS         → Diode:SMAJ12A         (unidirectional TVS)   [commit 6f0b507]
+- ic_analog: ICA-OPTO-ACPL224-1     symbols  Isolator:PC827       → Isolator:LTV-824      (AC-input dual opto)   [commit 6f0b507]
+- ic_power:  ICP-BRIDGE-HDS10M-1    symbols  Device:D_Bridge_+-AA → Device:D_Bridge_+A-A  (pad-order match)      [this commit]
+- NEW footprint: footprints/PERSONAL.pretty/Bridge_HDS10M_4SMD_GullWing.kicad_mod                                [this commit]
+Footprints otherwise unchanged. parts.db is gitignored; parts.sql is the committed source of truth.
 
 ## Known follow-ups / caveats
 

@@ -135,7 +135,7 @@ CREATE TABLE ic_power (
 );
 INSERT INTO ic_power VALUES('ICP-LDO-NCP1117-3V3-1','LDO regulator 3.3V 1A SOT-223 (onsemi NCP1117)','NCP1117-3.3','ldo',NULL,'3.3V','1A','SOT-223','onsemi','NCP1117LPST33T3G',NULL,NULL,NULL,NULL,'C146799',NULL,'active','Regulator_Linear:NCP1117-3.3_SOT223','Package_TO_SOT_SMD:SOT-223-3_TabPin2');
 INSERT INTO ic_power VALUES('ICP-LDO-LM317HV-1','Adjustable LDO regulator 1.2-57V 1.5A TO-220 (TI LM317HV)','LM317HV','ldo','up to 60V','1.2-57V adj','1.5A','TO-220','Texas Instruments','LM317HV',NULL,NULL,NULL,NULL,'C468256',NULL,'active','Regulator_Linear:LM317_TO-220','Package_TO_SOT_THT:TO-220-3_Vertical');
-INSERT INTO ic_power VALUES('ICP-BRIDGE-HDS10M-1','Bridge rectifier 1000V 1A SMD (Diodes Inc HDS10M-13)','HDS10M','bridge rectifier','1000V',NULL,'1A','HD SMD','Diodes Inc','HDS10M-13',NULL,NULL,NULL,NULL,'C2987006',NULL,'active','Device:D_Bridge_+-AA','PERSONAL:Bridge_HDS10M_4SMD_GullWing');
+INSERT INTO ic_power VALUES('ICP-BRIDGE-HDS10M-1','Bridge rectifier 1000V 1A SMD (Diodes Inc HDS10M-13)','HDS10M','bridge rectifier','1000V',NULL,'1A','HD SMD','Diodes Inc','HDS10M-13',NULL,NULL,NULL,NULL,'C2987006',NULL,'active','Device:D_Bridge_+A-A','PERSONAL:Bridge_HDS10M_4SMD_GullWing');
 CREATE TABLE ic_logic (
     internal_pn        TEXT PRIMARY KEY,
     description        TEXT NOT NULL,
