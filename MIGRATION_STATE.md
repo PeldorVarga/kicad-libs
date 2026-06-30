@@ -1,8 +1,9 @@
 # Pump-controller → Personal DB migration — resume state
 
 _Last updated: 2026-06-30 (session "symbol-conversion"). ✅ MIGRATION COMPLETE — all 41
-components relinked & verified, including the two formerly-deferred parts #29 (SW1) and
-#33 (IC8). Three DB symbol fixes + one custom footprint drawn this migration (see notes)._
+components relinked & verified (incl. formerly-deferred #29 SW1, #33 IC8), power symbols moved
+to stock power: lib, and H1/H2 mounting pads converted. The schematic now has ZERO eagle-import
+references. Three DB symbol fixes + two custom PERSONAL footprints drawn this migration (see notes)._
 
 ## What this task is
 
@@ -115,7 +116,13 @@ FORMERLY-DEFERRED, now DONE:
     PERSONAL → ${PERSONAL_LIB}/footprints/PERSONAL.pretty. Relink was geometrically a no-op; nets
     (R_RECT / Net-(IC8-~1) / GND / C) carried over unchanged.
 
-NOT in DB / leave as-is: H1, H2 (MOUNT-PAD-ROUND3.6 mounting pads — mechanical, intentionally excluded).
+Mounting pads (2026-06-30): H1/H2 converted from eagle-import:MOUNT-PAD-ROUND3.6 to stock
+symbol Mechanical:MountingHole_Pad + custom footprint PERSONAL:MountingHole_3.6mm_Pad (exact
+replica of the board's 3.6mm-drill / 5.842mm-pad plated pad, including the via-keepout zone;
+no DB part — mounting holes aren't catalog parts). Result: the schematic now has ZERO
+eagle-import references; the only remaining eagle-import artifact is its still-listed entry in
+the project sym-lib-table + the unused pump_controller_rp2040-eagle-import.kicad_sym file
+(safe to delete for cleanup, or keep as an archive of the original import).
 
 Power symbols (2026-06-30): +3V3 (15), GND (37), +12V (3) remapped from eagle-import to stock
 `power:` lib via Change Symbols; nets preserved (pin names identical). PWR_FLAG ×3 were already stock.
